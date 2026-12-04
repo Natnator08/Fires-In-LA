@@ -26,12 +26,13 @@ L.polyline(lakeAve, { color: "#9a3324", weight: 3 })
 const MARKERS = [
   {
     at: [34.1905, -118.1505],
-    text: "<strong>West of Lake Avenue</strong><br>According to LA Times reporting, electronic evacuation orders " +
-          "arrived around 3:25 to 3:30 a.m. on Jan. 8, 2025. All 17 initial deaths were on this side (Castleman et al.).",
+    text: "<strong>West of Lake Avenue</strong><br>The first evacuation order came at 3:25 a.m. on Jan. 8, 2025, with no " +
+          "warning before it (Ortiz and Schuppe). All 17 initial deaths were on this side (Castleman et al.).",
   },
   {
     at: [34.1905, -118.1150],
-    text: "<strong>East of Lake Avenue</strong><br>[ADD: when evacuation orders arrived here, and SOURCE]",
+    text: "<strong>East of Lake Avenue</strong><br>A first \"BE AWARE\" alert went out around 6:48 p.m. on Jan. 7, 2025, " +
+          "and a \"LEAVE NOW\" order reached parts of eastern Altadena at 7:26 p.m. (Ortiz and Schuppe).",
   },
 ];
 for (const m of MARKERS) L.marker(m.at).bindPopup(m.text).addTo(map);
